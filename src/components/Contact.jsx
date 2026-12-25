@@ -1,42 +1,5 @@
 function Contact() {
-  return (
-    <section id="contact" className="px-6 py-24">
-      <div className="mx-auto max-w-4xl text-center">
-
-        <p className="text-sm font-semibold uppercase tracking-widest text-cyan-400">
-          Contact
-        </p>
-
-        <h2 className="mt-2 text-4xl font-bold">
-          Let's build something useful.
-        </h2>
-
-        <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-400">
-          I'm open to frontend development opportunities, freelance projects,
-          collaborations, and opportunities to grow as a software engineer.
-        </p>
-
-        <div className="mt-8 flex flex-wrap justify-center gap-4">
-          <a
-            href="mailto:nsengimanagilbert599@gmail.com"
-            className="rounded-lg bg-cyan-500 px-6 py-3 font-semibold text-slate-950 hover:bg-cyan-400"
-          >
-            Email Me
-          </a>
-
-          <a
-            href="https://github.com/nsgilbert23"
-            target="_blank"
-            rel="noreferrer"
-            className="rounded-lg border border-slate-700 px-6 py-3 font-semibold hover:border-cyan-400 hover:text-cyan-400"
-          >
-            GitHub
-          </a>
-        </div>
-
-      </div>
-    </section>
-  );
+  const roles = ["Entry-level IT Support", "Help Desk", "Desktop Support", "Junior Systems Administrator", "Networking internships", "Remote IT support", "Industrial attachment"];
+  return <section id="contact" className="px-6 py-20 sm:py-24"><div className="mx-auto max-w-4xl text-center"><p className="text-sm font-semibold uppercase tracking-widest text-cyan-400">Contact</p><h2 className="mt-3 text-3xl font-bold sm:text-4xl">Ready to learn and contribute.</h2><p className="mx-auto mt-5 max-w-2xl text-lg leading-8 text-slate-400">I’m based in Rwanda and open to local and remote entry-level IT opportunities, internships and industrial attachment.</p><div className="mt-7 flex flex-wrap justify-center gap-2">{roles.map((role) => <span key={role} className="rounded-full border border-slate-700 bg-slate-900 px-3 py-1.5 text-sm text-slate-300">{role}</span>)}</div><div className="mt-8 flex flex-wrap justify-center gap-4"><a href="mailto:nsengimanagilbert599@gmail.com" className="rounded-lg bg-cyan-500 px-6 py-3 font-semibold text-slate-950 hover:bg-cyan-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300">Email Me</a><a href="https://github.com/nsgilbert23" target="_blank" rel="noreferrer" className="rounded-lg border border-slate-700 px-6 py-3 font-semibold hover:border-cyan-400 hover:text-cyan-300">GitHub</a></div><p className="mt-5 text-sm text-slate-500">nsengimanagilbert599@gmail.com · Rwanda</p></div></section>;
 }
-
 export default Contact;
