@@ -2,7 +2,7 @@
 
 Personal portfolio showcasing my academic background, software development projects, technical skills, and completed practical labs as a Computer Engineering student at the University of Rwanda.
 
-- **Live portfolio:** https://gilbert-portfolio-mzba.vercel.app
+- **Live portfolio:** https://gilbert-nsengimana.netlify.app
 - **GitHub profile:** https://github.com/nsgilbert23
 - **Degree:** Bachelor of Science in Computer Engineering
 - **Expected graduation:** 2028
@@ -124,7 +124,7 @@ Bachelor of Science in Computer Engineering
 
 - **Email:** nsengimanagilbert599@gmail.com
 - **GitHub:** https://github.com/nsgilbert23
-- **Portfolio:** https://gilbert-portfolio-mzba.vercel.app
+- **Portfolio:** https://gilbert-nsengimana.netlify.app
 
 ---
 
